@@ -1,0 +1,43 @@
+# Unrelated course material and local archives
+/FN77移动机器人运动规划新版/
+/planner2d_handoff_20260717.zip
+*.rar
+*.zip
+
+# Generated planner outputs
+**/latest_results/
+**/build/
+/output/
+
+# Compiled artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local Codex configuration
+.env
+.env.*
+!.env.example
+/.codex/
+
+# Regenerable large map products
+*.ply
+*.pgm
+
+# Binary reports are published separately from source history
+*.docx
+*.pdf
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
